@@ -1,0 +1,17 @@
+{
+ "name": "pt4_point_m2ae",
+ "group": "P4_SSL3D",
+ "stage": "S-train",
+ "verdict": "fail",
+ "reason": "not above the random-weight reference",
+ "metric": "linear probe balanced accuracy (5 KITTI object classes)",
+ "value": 0.8888,
+ "chance": 0.9128,
+ "first10_loss": 0.85097,
+ "last10_loss": 0.28344,
+ "gpu_h": 1.153,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-26 15:03",
+ "notes": "Point-M2AE (Zhang et al. 2022): three scales (256 / 128 / 64 centres), mask of the coarsest scale (80 %) back-projected to the finer ones, U-shaped decoder with skips. Workshop: dims 96 / 192 / 384, masked tokens excluded by attention masks; 40000 steps, batch 128, 7569 train objects; peak VRAM 7.8 GiB; seed 777"
+}
